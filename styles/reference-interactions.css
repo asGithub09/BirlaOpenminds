@@ -1,0 +1,326 @@
+﻿/* =========================================
+   REFERENCE HOVER INTERACTIONS
+========================================= */
+
+:root {
+  --hover-duration: 450ms;
+  --hover-ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* =========================================
+   STATISTICS CAROUSEL
+========================================= */
+
+.statistics-panel {
+  display: flex;
+  align-items: stretch;
+  gap: 0;
+  min-height: 240px;
+  height: 240px;
+  padding: 0 28px;
+  overflow: hidden;
+  border-radius: 20px;
+}
+
+.statistics-slider {
+  height: 100%;
+  flex: 1;
+  min-width: 0;
+}
+
+.statistics-slider .swiper-wrapper {
+  height: 100%;
+}
+
+.statistics-slider .swiper-slide {
+  height: 100%;
+}
+
+.statistics-arrow {
+  flex-shrink: 0;
+  width: 42px;
+  align-self: stretch;
+}
+
+.statistic {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+  min-height: 240px;
+  padding: 24px 26px;
+  overflow: hidden;
+  background: white;
+  cursor: default;
+
+  transition:
+    background-color var(--hover-duration)
+    var(--hover-ease);
+}
+
+.statistic-content {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 100%;
+
+  transform: translateY(0);
+
+  transition:
+    transform var(--hover-duration)
+    var(--hover-ease);
+}
+
+.statistic-content strong {
+  display: block;
+  font-size: clamp(32px, 4.03vw, 58px);
+  font-weight: 600;
+  line-height: 1.1;
+  white-space: nowrap;
+  color: var(--brand-maroon);
+
+  transition:
+    color var(--hover-duration)
+    var(--hover-ease);
+}
+
+.statistic-content > span {
+  font-size: 18px;
+  line-height: 1.4;
+  color: #444444;
+
+  transition:
+    color var(--hover-duration)
+    var(--hover-ease);
+}
+
+.statistic .statistic-hover-icon {
+  position: absolute;
+  top: 20px;
+  right: 25px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: white;
+  opacity: 0;
+
+  transform: translateY(-24px);
+
+  transition:
+    opacity 300ms ease,
+    transform var(--hover-duration)
+    var(--hover-ease);
+
+  pointer-events: none;
+}
+
+.statistic:hover,
+.statistic:focus-visible {
+  background-color: var(--brand-maroon);
+}
+
+.statistic:hover .statistic-content,
+.statistic:focus-visible .statistic-content {
+  transform: translateY(49px);
+}
+
+.statistic:hover .statistic-content strong,
+.statistic:hover .statistic-content > span,
+.statistic:focus-visible .statistic-content strong,
+.statistic:focus-visible .statistic-content > span {
+  color: white;
+}
+
+.statistic:hover .statistic-hover-icon,
+.statistic:focus-visible .statistic-hover-icon {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.statistic:focus-visible {
+  outline-offset: -3px;
+  outline-color: var(--brand-gold);
+}
+
+/* =========================================
+   NETWORK OF SCHOOLS
+========================================= */
+
+.network-grid {
+  position: relative;
+  align-items: center;
+  overflow: visible;
+  padding: 24px 12px 35px;
+  gap: 35px;
+}
+
+.network-grid > div {
+  position: relative;
+  min-width: 0;
+}
+
+.network-campus {
+  position: relative;
+  display: block;
+  width: 100%;
+  z-index: 1;
+
+  transform: scale(1);
+  transform-origin: center center;
+
+  filter: blur(0);
+
+  transition:
+    transform 500ms var(--hover-ease),
+    filter 400ms ease;
+}
+
+.campus-media-wrap {
+  overflow: visible;
+}
+
+.campus-media {
+  height: 265px;
+  border-radius: 65px 0 65px 65px;
+  transform: skewX(-8deg);
+  overflow: hidden;
+}
+
+.campus-media img {
+  transform: skewX(8deg) scale(1.12);
+  transition: none;
+}
+
+.campus-media:hover img {
+  transform: skewX(8deg) scale(1.12);
+}
+
+.network-campus h3 {
+  transform: scale(1);
+  transition: transform 500ms var(--hover-ease);
+}
+
+@media (hover: hover) and (pointer: fine) {
+
+  .network-grid:has(.network-campus:hover)
+  .network-campus:not(:hover) {
+    filter: blur(3px);
+    transform: scale(0.94);
+  }
+
+  .network-grid .network-campus:hover {
+    filter: blur(0);
+    transform: scale(1.16);
+    z-index: 10;
+  }
+
+  .network-grid > div:has(.network-campus:hover) {
+    z-index: 10;
+  }
+
+  .network-campus:hover h3 {
+    transform: scale(1.03);
+  }
+}
+
+.network-grid:has(.network-campus:focus-visible)
+.network-campus:not(:focus-visible) {
+  filter: blur(3px);
+  transform: scale(0.94);
+}
+
+.network-campus:focus-visible {
+  filter: blur(0);
+  transform: scale(1.12);
+  z-index: 10;
+}
+
+.network-grid > div:has(.network-campus:focus-visible) {
+  z-index: 10;
+}
+
+/* =========================================
+   TABLET AND MOBILE
+========================================= */
+
+@media (max-width: 1100px) {
+  .statistic {
+    padding-inline: 16px;
+  }
+
+  .statistic-content strong {
+    font-size: clamp(28px, 3.8vw, 48px);
+  }
+
+  .campus-media {
+    height: 220px;
+  }
+}
+
+@media (max-width: 767px) {
+  .statistics-panel {
+    min-height: 165px;
+    height: 165px;
+    padding: 0 5px;
+  }
+
+  .statistics-arrow {
+    width: 25px;
+  }
+
+  .statistic {
+    min-height: 165px;
+    padding: 15px 8px;
+  }
+
+  .statistic-content strong {
+    font-size: clamp(22px, 6vw, 34px);
+  }
+
+  .statistic-content > span {
+    font-size: 12px;
+  }
+
+  .statistic .statistic-hover-icon {
+    top: 12px;
+    right: 12px;
+  }
+
+  .statistic-hover-icon svg {
+    width: 30px;
+    height: 30px;
+  }
+
+  .statistic:hover .statistic-content,
+  .statistic:focus-visible .statistic-content {
+    transform: translateY(25px);
+  }
+
+  .network-grid {
+    gap: 30px 15px;
+    padding: 12px 0 20px;
+  }
+
+  .campus-media {
+    height: 190px;
+    border-radius: 40px 0 40px 40px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .statistic,
+  .statistic-content,
+  .statistic-content strong,
+  .statistic-content > span,
+  .statistic .statistic-hover-icon,
+  .network-campus,
+  .network-campus h3 {
+    transition: none;
+  }
+}

@@ -1,0 +1,302 @@
+[
+  {
+    "route": "/",
+    "status": 200,
+    "passed": true
+  },
+  {
+    "route": "/about",
+    "status": 200,
+    "passed": true
+  },
+  {
+    "route": "/academics",
+    "status": 200,
+    "passed": true
+  },
+  {
+    "route": "/admission",
+    "status": 200,
+    "passed": true
+  },
+  {
+    "route": "/alumni",
+    "status": 200,
+    "passed": true
+  },
+  {
+    "route": "/aspire",
+    "status": 200,
+    "passed": true
+  },
+  {
+    "route": "/awards",
+    "status": 200,
+    "passed": true
+  },
+  {
+    "route": "/blog",
+    "status": 200,
+    "passed": true
+  },
+  {
+    "route": "/board-mastery-program",
+    "status": 200,
+    "passed": true
+  },
+  {
+    "route": "/calculators",
+    "status": 200,
+    "passed": true
+  },
+  {
+    "route": "/campus-1",
+    "status": 200,
+    "passed": true
+  },
+  {
+    "route": "/campus-10",
+    "status": 200,
+    "passed": true
+  },
+  {
+    "route": "/campus-11",
+    "status": 200,
+    "passed": true
+  },
+  {
+    "route": "/campus-12",
+    "status": 200,
+    "passed": true
+  },
+  {
+    "route": "/campus-13",
+    "status": 200,
+    "passed": true
+  },
+  {
+    "route": "/campus-14",
+    "status": 200,
+    "passed": true
+  },
+  {
+    "route": "/campus-15",
+    "status": 200,
+    "passed": true
+  },
+  {
+    "route": "/campus-16",
+    "status": 200,
+    "passed": true
+  },
+  {
+    "route": "/campus-17",
+    "status": 200,
+    "passed": true
+  },
+  {
+    "route": "/campus-18",
+    "status": 200,
+    "passed": true
+  },
+  {
+    "route": "/campus-19",
+    "status": 200,
+    "passed": true
+  },
+  {
+    "route": "/campus-2",
+    "status": 200,
+    "passed": true
+  },
+  {
+    "route": "/campus-20",
+    "status": 200,
+    "passed": true
+  },
+  {
+    "route": "/campus-21",
+    "status": 200,
+    "passed": true
+  },
+  {
+    "route": "/campus-3",
+    "status": 200,
+    "passed": true
+  },
+  {
+    "route": "/campus-4",
+    "status": 200,
+    "passed": true
+  },
+  {
+    "route": "/campus-5",
+    "status": 200,
+    "passed": true
+  },
+  {
+    "route": "/campus-6",
+    "status": 200,
+    "passed": true
+  },
+  {
+    "route": "/campus-7",
+    "status": 200,
+    "passed": true
+  },
+  {
+    "route": "/campus-8",
+    "status": 200,
+    "passed": true
+  },
+  {
+    "route": "/campus-9",
+    "status": 200,
+    "passed": true
+  },
+  {
+    "route": "/campus-visit",
+    "status": 200,
+    "passed": true
+  },
+  {
+    "route": "/career",
+    "status": 200,
+    "passed": true
+  },
+  {
+    "route": "/career-guidance",
+    "status": 200,
+    "passed": true
+  },
+  {
+    "route": "/cbse-syllabus",
+    "status": 200,
+    "passed": true
+  },
+  {
+    "route": "/co-curricular",
+    "status": 200,
+    "passed": true
+  },
+  {
+    "route": "/contact",
+    "status": 200,
+    "passed": true
+  },
+  {
+    "route": "/converters",
+    "status": 200,
+    "passed": true
+  },
+  {
+    "route": "/digital-learning",
+    "status": 200,
+    "passed": true
+  },
+  {
+    "route": "/disclaimer",
+    "status": 200,
+    "passed": true
+  },
+  {
+    "route": "/educators",
+    "status": 200,
+    "passed": true
+  },
+  {
+    "route": "/euronova",
+    "status": 200,
+    "passed": true
+  },
+  {
+    "route": "/extra-curricular",
+    "status": 200,
+    "passed": true
+  },
+  {
+    "route": "/icse-syllabus",
+    "status": 200,
+    "passed": true
+  },
+  {
+    "route": "/infirmary",
+    "status": 200,
+    "passed": true
+  },
+  {
+    "route": "/infrastructure",
+    "status": 200,
+    "passed": true
+  },
+  {
+    "route": "/library",
+    "status": 200,
+    "passed": true
+  },
+  {
+    "route": "/nep-2020-curriculum",
+    "status": 200,
+    "passed": true
+  },
+  {
+    "route": "/orion",
+    "status": 200,
+    "passed": true
+  },
+  {
+    "route": "/partner",
+    "status": 200,
+    "passed": true
+  },
+  {
+    "route": "/privacy-policy",
+    "status": 200,
+    "passed": true
+  },
+  {
+    "route": "/safety",
+    "status": 200,
+    "passed": true
+  },
+  {
+    "route": "/schools",
+    "status": 200,
+    "passed": true
+  },
+  {
+    "route": "/sel",
+    "status": 200,
+    "passed": true
+  },
+  {
+    "route": "/social-media",
+    "status": 200,
+    "passed": true
+  },
+  {
+    "route": "/terms",
+    "status": 200,
+    "passed": true
+  },
+  {
+    "route": "/testimonials",
+    "status": 200,
+    "passed": true
+  },
+  {
+    "route": "/transport",
+    "status": 200,
+    "passed": true
+  },
+  {
+    "route": "/university-tie-ups",
+    "status": 200,
+    "passed": true
+  },
+  {
+    "route": "/well-being",
+    "status": 200,
+    "passed": true
+  }
+]

@@ -1,0 +1,688 @@
+[
+  {
+    "menu": "Why EuroSchool",
+    "links": [
+      {
+        "text": "",
+        "href": "https://www.euroschoolindia.com/",
+        "x": 145,
+        "y": 11.0625,
+        "width": 170,
+        "height": 47.875,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "color": "rgb(0, 125, 197)"
+      },
+      {
+        "text": "Overview",
+        "href": "https://www.euroschoolindia.com/why-euroschool/",
+        "x": 743.34375,
+        "y": 95,
+        "width": 76.171875,
+        "height": 20,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "color": "rgb(45, 45, 45)"
+      },
+      {
+        "text": "Educators",
+        "href": "https://www.euroschoolindia.com/why-euroschool/educators/",
+        "x": 743.34375,
+        "y": 121,
+        "width": 82.125,
+        "height": 20,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "color": "rgb(45, 45, 45)"
+      },
+      {
+        "text": "Academics",
+        "href": "https://www.euroschoolindia.com/why-euroschool/academics/",
+        "x": 743.34375,
+        "y": 147,
+        "width": 89.578125,
+        "height": 20,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "color": "rgb(45, 45, 45)"
+      },
+      {
+        "text": "EuroNova",
+        "href": "https://www.euroschoolindia.com/why-euroschool/euronova/",
+        "x": 743.34375,
+        "y": 173,
+        "width": 79.0625,
+        "height": 20,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "color": "rgb(45, 45, 45)"
+      },
+      {
+        "text": "NEP 2020 Curriculum",
+        "href": "https://www.euroschoolindia.com/why-euroschool/nep-2020-curriculum/",
+        "x": 743.34375,
+        "y": 199,
+        "width": 175.09375,
+        "height": 20,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "color": "rgb(45, 45, 45)"
+      },
+      {
+        "text": "SEL",
+        "href": "https://www.euroschoolindia.com/why-euroschool/social-emotional-learning/",
+        "x": 743.34375,
+        "y": 225,
+        "width": 30.171875,
+        "height": 20,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "color": "rgb(45, 45, 45)"
+      },
+      {
+        "text": "Center of Well Being",
+        "href": "https://www.euroschoolindia.com/why-euroschool/cowb/",
+        "x": 1006.671875,
+        "y": 95,
+        "width": 167.328125,
+        "height": 20,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "color": "rgb(45, 45, 45)"
+      },
+      {
+        "text": "Aspire",
+        "href": "https://www.euroschoolindia.com/why-euroschool/aspire/",
+        "x": 1006.671875,
+        "y": 121,
+        "width": 51.203125,
+        "height": 20,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "color": "rgb(45, 45, 45)"
+      },
+      {
+        "text": "Extra Curricular Activities",
+        "href": "https://www.euroschoolindia.com/why-euroschool/extra-curricular-activities/",
+        "x": 1006.671875,
+        "y": 147,
+        "width": 204.15625,
+        "height": 20,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "color": "rgb(45, 45, 45)"
+      },
+      {
+        "text": "Digital Learning",
+        "href": "https://www.euroschoolindia.com/why-euroschool/digital-learning/",
+        "x": 1006.671875,
+        "y": 173,
+        "width": 130.046875,
+        "height": 20,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "color": "rgb(45, 45, 45)"
+      },
+      {
+        "text": "Safety Certification",
+        "href": "https://www.euroschoolindia.com/why-euroschool/safety-certification/",
+        "x": 1006.671875,
+        "y": 199,
+        "width": 153.734375,
+        "height": 20,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "color": "rgb(45, 45, 45)"
+      },
+      {
+        "text": "Orion New",
+        "href": "https://www.euroschoolindia.com/why-euroschool/orion/",
+        "x": 1006.671875,
+        "y": 225,
+        "width": 89.390625,
+        "height": 24.328125,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "color": "rgb(45, 45, 45)"
+      },
+      {
+        "text": "Board Mastery ProgramNew",
+        "href": "https://www.euroschoolindia.com/why-euroschool/board-mastery-program/",
+        "x": 1006.671875,
+        "y": 255.328125,
+        "width": 232.953125,
+        "height": 24.328125,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "color": "rgb(45, 45, 45)"
+      },
+      {
+        "text": "Blogs",
+        "href": "https://www.euroschoolindia.com/blogs/",
+        "x": 743.328125,
+        "y": 23,
+        "width": 45.796875,
+        "height": 24,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "color": "rgb(0, 125, 197)"
+      },
+      {
+        "text": "Alumni",
+        "href": "https://www.euroschoolindia.com/alumni-network/",
+        "x": 825.125,
+        "y": 23,
+        "width": 59.28125,
+        "height": 24,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "color": "rgb(0, 125, 197)"
+      },
+      {
+        "text": "Admissions",
+        "href": "https://www.euroschoolindia.com/admissions/",
+        "x": 1097.890625,
+        "y": 15,
+        "width": 140.109375,
+        "height": 40,
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "",
+        "href": "https://www.euroschoolindia.com/#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6Ijk2MDgiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D",
+        "x": 1268,
+        "y": 24,
+        "width": 22,
+        "height": 22,
+        "fontSize": "22px",
+        "fontWeight": "500",
+        "color": "rgb(45, 45, 45)"
+      }
+    ]
+  },
+  {
+    "menu": "Our Schools",
+    "links": [
+      {
+        "text": "",
+        "href": "https://www.euroschoolindia.com/",
+        "x": 145,
+        "y": 11.0625,
+        "width": 170,
+        "height": 47.875,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "color": "rgb(0, 125, 197)"
+      },
+      {
+        "text": "Bengaluru",
+        "href": "https://www.euroschoolindia.com/best-schools-in-bangalore/",
+        "x": 150,
+        "y": 95,
+        "width": 97.953125,
+        "height": 22,
+        "fontSize": "18px",
+        "fontWeight": "600",
+        "color": "rgb(0, 125, 197)"
+      },
+      {
+        "text": "CBSE Bannerghatta",
+        "href": "https://www.euroschoolindia.com/best-schools-in-bangalore/cbse-bannerghatta/",
+        "x": 150,
+        "y": 125,
+        "width": 161.90625,
+        "height": 20,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "color": "rgb(45, 45, 45)"
+      },
+      {
+        "text": "CBSE Chimney Hills",
+        "href": "https://www.euroschoolindia.com/best-schools-in-bangalore/cbse-chimney-hills/",
+        "x": 150,
+        "y": 151,
+        "width": 160.46875,
+        "height": 20,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "color": "rgb(45, 45, 45)"
+      },
+      {
+        "text": "CBSE Electronic City",
+        "href": "https://www.euroschoolindia.com/best-schools-in-bangalore/cbse-electronic-city/",
+        "x": 150,
+        "y": 177,
+        "width": 165.4375,
+        "height": 20,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "color": "rgb(45, 45, 45)"
+      },
+      {
+        "text": "CBSE Gunjur (Proposed)",
+        "href": "https://www.euroschoolindia.com/best-schools-in-bangalore/cbse-gunjur/",
+        "x": 150,
+        "y": 203,
+        "width": 197.1875,
+        "height": 20,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "color": "rgb(45, 45, 45)"
+      },
+      {
+        "text": "CBSE Hennur (Proposed)",
+        "href": "https://www.euroschoolindia.com/best-schools-in-bangalore/cbse-hennur/",
+        "x": 150,
+        "y": 229,
+        "width": 203.140625,
+        "height": 20,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "color": "rgb(45, 45, 45)"
+      },
+      {
+        "text": "ICSE HSR",
+        "href": "https://www.euroschoolindia.com/best-schools-in-bangalore/icse-hsr-layout/",
+        "x": 150,
+        "y": 255,
+        "width": 75.890625,
+        "height": 20,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "color": "rgb(45, 45, 45)"
+      },
+      {
+        "text": "CBSE Yelahanka – North Campus",
+        "href": "https://www.euroschoolindia.com/best-schools-in-bangalore/cbse-yelahanka-north-campus/",
+        "x": 150,
+        "y": 281,
+        "width": 268.234375,
+        "height": 20,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "color": "rgb(45, 45, 45)"
+      },
+      {
+        "text": "CBSE Yelahanka – Nova Campus",
+        "href": "https://www.euroschoolindia.com/best-schools-in-bangalore/cbse-kogilu-nova-campus/",
+        "x": 150,
+        "y": 307,
+        "width": 261.84375,
+        "height": 20,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "color": "rgb(45, 45, 45)"
+      },
+      {
+        "text": "CBSE Whitefield",
+        "href": "https://www.euroschoolindia.com/best-schools-in-bangalore/cbse-whitefield/",
+        "x": 150,
+        "y": 333,
+        "width": 133,
+        "height": 20,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "color": "rgb(45, 45, 45)"
+      },
+      {
+        "text": "Mumbai",
+        "href": "https://www.euroschoolindia.com/best-schools-in-mumbai/",
+        "x": 481.6875,
+        "y": 95,
+        "width": 76.765625,
+        "height": 22,
+        "fontSize": "18px",
+        "fontWeight": "600",
+        "color": "rgb(0, 125, 197)"
+      },
+      {
+        "text": "ICSE Airoli",
+        "href": "https://www.euroschoolindia.com/best-schools-in-mumbai/icse-airoli-navi-mumbai/",
+        "x": 481.6875,
+        "y": 125,
+        "width": 82.96875,
+        "height": 20,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "color": "rgb(45, 45, 45)"
+      },
+      {
+        "text": "CBSE Balkum Thane",
+        "href": "https://www.euroschoolindia.com/best-schools-in-mumbai/cbse-balkum-thane/",
+        "x": 481.6875,
+        "y": 151,
+        "width": 166.90625,
+        "height": 20,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "color": "rgb(45, 45, 45)"
+      },
+      {
+        "text": "CBSE Dombivli",
+        "href": "https://www.euroschoolindia.com/best-schools-in-mumbai/cbse-dombivli-thane/",
+        "x": 481.6875,
+        "y": 177,
+        "width": 122.03125,
+        "height": 20,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "color": "rgb(45, 45, 45)"
+      },
+      {
+        "text": "ICSE Ghodbunder Thane",
+        "href": "https://www.euroschoolindia.com/best-schools-in-mumbai/icse-ghodbunder-road-thane/",
+        "x": 481.6875,
+        "y": 203,
+        "width": 200.390625,
+        "height": 20,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "color": "rgb(45, 45, 45)"
+      },
+      {
+        "text": "CBSE Upper Thane",
+        "href": "https://www.euroschoolindia.com/best-schools-in-mumbai/cbse-upper-thane/",
+        "x": 481.6875,
+        "y": 229,
+        "width": 154.171875,
+        "height": 20,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "color": "rgb(45, 45, 45)"
+      },
+      {
+        "text": "Pune",
+        "href": "https://www.euroschoolindia.com/best-schools-in-pune/",
+        "x": 777.15625,
+        "y": 95,
+        "width": 48.890625,
+        "height": 22,
+        "fontSize": "18px",
+        "fontWeight": "600",
+        "color": "rgb(0, 125, 197)"
+      },
+      {
+        "text": "CBSE Kharadi",
+        "href": "https://www.euroschoolindia.com/best-schools-in-pune/cbse-kharadi/",
+        "x": 777.15625,
+        "y": 125,
+        "width": 111.265625,
+        "height": 20,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "color": "rgb(45, 45, 45)"
+      },
+      {
+        "text": "CBSE Manjri (Proposed)",
+        "href": "https://www.euroschoolindia.com/best-schools-in-pune/cbse-manjri/",
+        "x": 777.15625,
+        "y": 151,
+        "width": 192.375,
+        "height": 20,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "color": "rgb(45, 45, 45)"
+      },
+      {
+        "text": "ICSE Undri",
+        "href": "https://www.euroschoolindia.com/best-schools-in-pune/icse-undri/",
+        "x": 777.15625,
+        "y": 177,
+        "width": 86.703125,
+        "height": 20,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "color": "rgb(45, 45, 45)"
+      },
+      {
+        "text": "CBSE Wakad",
+        "href": "https://www.euroschoolindia.com/best-schools-in-pune/cbse-wakad/",
+        "x": 777.15625,
+        "y": 203,
+        "width": 105.359375,
+        "height": 20,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "color": "rgb(45, 45, 45)"
+      },
+      {
+        "text": "ICSE Wakad",
+        "href": "https://www.euroschoolindia.com/best-schools-in-pune/icse-wakad/",
+        "x": 777.15625,
+        "y": 229,
+        "width": 98.1875,
+        "height": 20,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "color": "rgb(45, 45, 45)"
+      },
+      {
+        "text": "Hyderabad",
+        "href": "https://www.euroschoolindia.com/best-schools-in-hyderabad/",
+        "x": 1063.578125,
+        "y": 95,
+        "width": 101.53125,
+        "height": 22,
+        "fontSize": "18px",
+        "fontWeight": "600",
+        "color": "rgb(0, 125, 197)"
+      },
+      {
+        "text": "CBSE Hitec City",
+        "href": "https://www.euroschoolindia.com/best-schools-in-hyderabad/cbse-gachibowli-hitech-city/",
+        "x": 1063.578125,
+        "y": 125,
+        "width": 126.234375,
+        "height": 20,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "color": "rgb(45, 45, 45)"
+      },
+      {
+        "text": "CBSE Kukatpally – Metro Campus",
+        "href": "https://www.euroschoolindia.com/best-schools-in-hyderabad/cbse-kukatpally-metro-campus/",
+        "x": 1063.578125,
+        "y": 151,
+        "width": 226.421875,
+        "height": 40,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "color": "rgb(45, 45, 45)"
+      },
+      {
+        "text": "Blogs",
+        "href": "https://www.euroschoolindia.com/blogs/",
+        "x": 743.328125,
+        "y": 23,
+        "width": 45.796875,
+        "height": 24,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "color": "rgb(0, 125, 197)"
+      },
+      {
+        "text": "Alumni",
+        "href": "https://www.euroschoolindia.com/alumni-network/",
+        "x": 825.125,
+        "y": 23,
+        "width": 59.28125,
+        "height": 24,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "color": "rgb(0, 125, 197)"
+      },
+      {
+        "text": "Admissions",
+        "href": "https://www.euroschoolindia.com/admissions/",
+        "x": 1097.890625,
+        "y": 15,
+        "width": 140.109375,
+        "height": 40,
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "",
+        "href": "https://www.euroschoolindia.com/#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6Ijk2MDgiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D",
+        "x": 1268,
+        "y": 24,
+        "width": 22,
+        "height": 22,
+        "fontSize": "22px",
+        "fontWeight": "500",
+        "color": "rgb(45, 45, 45)"
+      }
+    ]
+  },
+  {
+    "menu": "Contact",
+    "links": [
+      {
+        "text": "",
+        "href": "https://www.euroschoolindia.com/",
+        "x": 145,
+        "y": 11.0625,
+        "width": 170,
+        "height": 47.875,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "color": "rgb(0, 125, 197)"
+      },
+      {
+        "text": "Blogs",
+        "href": "https://www.euroschoolindia.com/blogs/",
+        "x": 743.328125,
+        "y": 23,
+        "width": 45.796875,
+        "height": 24,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "color": "rgb(0, 125, 197)"
+      },
+      {
+        "text": "Alumni",
+        "href": "https://www.euroschoolindia.com/alumni-network/",
+        "x": 825.125,
+        "y": 23,
+        "width": 59.28125,
+        "height": 24,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "color": "rgb(0, 125, 197)"
+      },
+      {
+        "text": "+91 7038 555 555",
+        "href": "tel:+91%207038%20555%20555",
+        "x": 150,
+        "y": 95,
+        "width": 340,
+        "height": 24,
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "color": "rgb(0, 125, 197)"
+      },
+      {
+        "text": "connect@euroschoolindia.com",
+        "href": "mailto:connect@euroschoolindia.com",
+        "x": 150,
+        "y": 129,
+        "width": 340,
+        "height": 24,
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "color": "rgb(0, 125, 197)"
+      },
+      {
+        "text": "Instagram",
+        "href": "https://www.instagram.com/euroschoolindia/",
+        "x": 550,
+        "y": 131,
+        "width": 24,
+        "height": 24,
+        "fontSize": "12px",
+        "fontWeight": "500",
+        "color": "rgb(0, 125, 197)"
+      },
+      {
+        "text": "Youtube",
+        "href": "https://www.youtube.com/channel/UCnI54HWGbt7bILczIubPY3Q",
+        "x": 580,
+        "y": 131,
+        "width": 24,
+        "height": 24,
+        "fontSize": "12px",
+        "fontWeight": "500",
+        "color": "rgb(0, 125, 197)"
+      },
+      {
+        "text": "Facebook",
+        "href": "https://www.facebook.com/EuroSchoolIndia",
+        "x": 610,
+        "y": 131,
+        "width": 24,
+        "height": 24,
+        "fontSize": "12px",
+        "fontWeight": "500",
+        "color": "rgb(0, 125, 197)"
+      },
+      {
+        "text": "Contact Us",
+        "href": "https://www.euroschoolindia.com/contact-us/",
+        "x": 950,
+        "y": 95,
+        "width": 88.84375,
+        "height": 20,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "color": "rgb(45, 45, 45)"
+      },
+      {
+        "text": "Careers",
+        "href": "https://www.euroschoolindia.com/careers/",
+        "x": 950,
+        "y": 121,
+        "width": 61.40625,
+        "height": 20,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "color": "rgb(45, 45, 45)"
+      },
+      {
+        "text": "Partner With Us",
+        "href": "https://www.lighthouse-learning.com/partner-with-us.html",
+        "x": 950,
+        "y": 147,
+        "width": 130.5625,
+        "height": 20,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "color": "rgb(45, 45, 45)"
+      },
+      {
+        "text": "Admissions",
+        "href": "https://www.euroschoolindia.com/admissions/",
+        "x": 1097.890625,
+        "y": 15,
+        "width": 140.109375,
+        "height": 40,
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "",
+        "href": "https://www.euroschoolindia.com/#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6Ijk2MDgiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D",
+        "x": 1268,
+        "y": 24,
+        "width": 22,
+        "height": 22,
+        "fontSize": "22px",
+        "fontWeight": "500",
+        "color": "rgb(45, 45, 45)"
+      }
+    ]
+  }
+]

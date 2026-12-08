@@ -1,69 +1,67 @@
-import Image from "next/image";
-import styles from "./page.module.css";
+﻿import AlumniSection from "@/components/home/AlumniSection";
+import VoicesOfTrust from "@/components/home/VoicesOfTrust";
+import AdmissionBanner from "@/components/home/AdmissionBanner";
+import LatestUpdates from "@/components/home/LatestUpdates";
+import FAQSection from "@/components/home/FAQSection";
+import SiteFooter from "@/components/layout/SiteFooter";
+
+import "@/styles/lower-homepage.css";
+
+import Link from "next/link";
+
+import SiteHeader from "@/components/layout/SiteHeader";
+import HeroSection from "@/components/home/HeroSection";
+import StatisticsCarousel from "@/components/home/StatisticsCarousel";
+import AboutSection from "@/components/home/AboutSection";
+import SchoolNetwork from "@/components/home/SchoolNetwork";
+import SchoolingExperience from "@/components/home/SchoolingExperience";
+import SchoolEcosystem from "@/components/home/SchoolEcosystem";
+import StudentLife from "@/components/home/StudentLife";
+
+import SmoothScroll from "@/components/animations/SmoothScroll";
+import Reveal from "@/components/animations/Reveal";
+import FloatingEnquiry from "@/components/ui/FloatingEnquiry";
+
+import "@/styles/home-sections.css";
+import "@/styles/reference-interactions.css";
 
 export default function Home() {
   return (
-    <div className={styles.page}>
-      <main className={styles.main}>
-        <Image
-          className={styles.logo}
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className={styles.intro}>
-          <h1>
-            To get started, edit the{" "}
-            <code className={styles.code}>page.tsx</code> file.
-          </h1>
-          <p>
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
-        </div>
-        <div className={styles.ctas}>
-          <a
-            className={styles.primary}
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
+    <>
+      <SmoothScroll />
+      <SiteHeader />
+
+      <main>
+        <HeroSection />
+        <StatisticsCarousel />
+        <AboutSection />
+
+        <SchoolNetwork />
+        <SchoolingExperience />
+
+        <Reveal className="admission-divider">
+          <Link
+            href="/admission"
+            className="brand-button"
           >
-            <Image
-              className={styles.logo}
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={14}
-            />
-            Deploy Now
-          </a>
-          <a
-            className={styles.secondary}
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
+            Talk to an Admission Counsellor
+          </Link>
+        </Reveal>
+
+        <SchoolEcosystem />
+        <StudentLife />
+
+        <AlumniSection />
+        <VoicesOfTrust />
+        <AdmissionBanner />
+        <LatestUpdates />
+        <FAQSection />
       </main>
-    </div>
+      <SiteFooter />
+
+      <FloatingEnquiry />
+    </>
   );
 }
+
+
