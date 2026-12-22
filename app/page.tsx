@@ -1,5 +1,5 @@
 import AlumniSection from "@/components/home/AlumniSection";
-import VoicesOfTrust from "@/components/home/VoicesOfTrust";
+import VoicesOfTrust from "@/components/home/VoicesOfTrustClient";
 import AdmissionBanner from "@/components/home/AdmissionBanner";
 import LatestUpdates from "@/components/home/LatestUpdates";
 import FAQSection from "@/components/home/FAQSection";
