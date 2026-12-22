@@ -24,12 +24,12 @@ const ecosystem = [
     icon: ShieldCheck
   },
   {
-    title: "Stream Labs",
+    title: "Kalam Lab",
     href: "/classroom",
     icon: Users
   },
   {
-    title: "Aerospace Lab",
+    title: "Kalam Lab",
     href: "/classroom",
     icon: GraduationCap
   },
@@ -63,7 +63,7 @@ export default function SchoolEcosystem() {
 
         <Reveal className="ecosystem-visual">
           <MediaPlaceholder
-            src="/media/birla/infrastructure/bkt-birla-open-mind-school-computer-lab-efff4a6f.webp"
+            src="/media/birla/new-gallery/computer-lab-placeholder.svg"
             label="SCHOOL ECOSYSTEM IMAGE"
             className="ecosystem-image"
           />

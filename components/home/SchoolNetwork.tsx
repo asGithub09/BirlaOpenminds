@@ -3,7 +3,7 @@ import { ArrowRight } from "lucide-react";
 import Reveal from "@/components/animations/Reveal";
 import MediaPlaceholder from "@/components/ui/MediaPlaceholder";
 
-const campuses = [{"name": "Classrooms", "image": "/media/birla/infrastructure/classrom-bf9355bd.webp", "href": "/infrastructure"}, {"name": "Stream Labs", "image": "/media/birla/infrastructure/lab-84d05941.webp", "href": "/classroom"}, {"name": "Sports", "image": "/media/birla/sports/bkt-birla-open-mind-school-crickrt-academy-2eb852c3.webp", "href": "/sports"}, {"name": "The Gurukul Hub", "image": "/media/birla/campus/gurukul-d648c744.webp", "href": "/infrastructure"}];
+const campuses = [{"name": "Classrooms", "image": "/media/birla/infrastructure/classrom-bf9355bd.webp", "href": "/infrastructure"}, {"name": "Kalam Lab", "image": "/media/birla/new-gallery/kalam-lab/aerospace-display.webp", "href": "/classroom"}, {"name": "Sports", "image": "/media/birla/new-gallery/sports/student-cricket.webp", "href": "/sports"}, {"name": "The Gurukul Hub", "image": "/media/birla/campus/gurukul-d648c744.webp", "href": "/infrastructure"}];
 
 export default function SchoolNetwork() {
   return (

@@ -7,6 +7,7 @@ import {
 } from "react";
 
 import Link from "next/link";
+import AnnouncementBar from "./AnnouncementBar";
 import Image from "next/image";
 
 import {
@@ -183,7 +184,8 @@ export default function SiteHeader() {
     />
         </Link>
 
-        <nav
+        <div className="birla-nav-stack">
+<nav
           className="mega-desktop-nav"
           aria-label="Main navigation"
         >
@@ -254,8 +256,10 @@ export default function SiteHeader() {
             </div>
           ))}
         </nav>
+<AnnouncementBar />
+</div>
 
-        <div className="header-actions">
+<div className="header-actions">
 
           <Link
             href="/admission"

@@ -24,7 +24,7 @@
   "curriculum": {
     "title": "Curriculum",
     "source": "https://www.birlaopenmindslko.com/curriculm.php",
-    "image": "/media/birla/academics/class-2nd-bkt-open-mind-school-eb81318f.webp",
+    "image": "/media/birla/infrastructure/classrom-bf9355bd.webp",
     "paragraphs": [
       "The National Education Policy (NEP) 2020 marks a transformative shift in India’s education system, emphasizing holistic development, skill-based learning, and a futuristic approach to education. At Birla Open Minds, we are proud to align our curriculum with the vision and principles of NEP 2020, ensuring that students are well-prepared to meet the demands of the 21st century.",
       "NEP 2020 promotes a balanced learning approach that integrates academics with arts, sports, and life skills. At Birla Open Minds, we go beyond textbooks to encourage experiential learning, critical thinking, and creativity, helping students develop into well-rounded individuals.",
@@ -46,7 +46,7 @@
     "image": "/media/birla/campus/birla-open-mind-bkt-campus-d0f34e9c.webp",
     "paragraphs": [
       "The infrastructure of Birla Open Minds represents a modern, student-centered approach to education, designed to inspire creativity, collaboration, and holistic growth. The campus integrates innovative architecture with functionality, featuring open, adaptable layouts that maximize natural light and ventilation, fostering a conducive environment for interactive and inclusive learning.",
-      "The seamless blend of indoor and outdoor spaces defines the school’s design. Lush green areas, gardens, and courtyards offer students opportunities for relaxation and informal learning, while state-of-the-art classrooms ensure engaging, technology-driven education. Specialized zones such as STEM labs, robotics and AI hubs, and creative arts studios empower students to explore their interests and build future-ready skills.",
+      "The seamless blend of indoor and outdoor spaces defines the school’s design. Lush green areas, gardens, and courtyards offer students opportunities for relaxation and informal learning, while state-of-the-art classrooms ensure engaging, technology-driven education. Specialized zones such as Kalam Lab, robotics and AI hubs, and creative arts studios empower students to explore their interests and build future-ready skills.",
       "Safety and security are at the forefront, with advanced systems like CCTV surveillance, biometric access, and regular safety drills. The child-friendly designs and ergonomic furniture create a secure, comfortable, and nurturing learning environment.",
       "At Birla Open Minds, every aspect of the infrastructure is crafted to prepare students for the 21st century, providing a safe, innovative, and inspiring space to excel academically, socially, and creatively.",
       "Classrooms are flexible and future-ready, incorporating modular furniture, interactive whiteboards, and advanced AV systems. The layout fosters collaboration, creativity, and engagement. Large windows and eco-friendly lighting create a bright and welcoming atmosphere. Smart classroom technology allows teachers to integrate multimedia and interactive tools for an enriched learning experience."
@@ -73,139 +73,101 @@
     "source": "https://www.birlaopenmindslko.com/classroom.php",
     "image": "/media/birla/academics/lab-3-2e4b1702.webp",
     "paragraphs": [
-      "At Birla Open Minds, we are dedicated to nurturing the creative and intellectual potential of our students, preparing them for the challenges of the future. One of the ways we do this is through our state-of-the-art STEAM Lab, powered by AeroBay. This innovative learning space is designed to integrate the key areas of Science, Technology, Engineering, Arts, and Mathematics (STEAM), encouraging students to explore, experiment, and create in a hands-on environment. The STEAM Lab by AeroBay offers students the opportunity to develop critical thinking and problem-solving skills, while fostering collaboration, creativity, and innovation. Through engaging projects and interactive experiences, students are encouraged to think outside the box, apply their knowledge in real-world scenarios, and prepare for careers in cutting-edge fields. By combining technology and art with science and engineering, the STEAM Lab helps students build a strong foundation for future success in a rapidly evolving world."
+      "At Birla Open Minds, we are dedicated to nurturing the creative and intellectual potential of our students, preparing them for the challenges of the future. One of the ways we do this is through our state-of-the-art Kalam Lab. This innovative learning space is designed to integrate the key areas of Science, Technology, Engineering, Arts, and Mathematics (STEAM), encouraging students to explore, experiment, and create in a hands-on environment. The Kalam Lab offers students the opportunity to develop critical thinking and problem-solving skills, while fostering collaboration, creativity, and innovation. Through engaging projects and interactive experiences, students are encouraged to think outside the box, apply their knowledge in real-world scenarios, and prepare for careers in cutting-edge fields. By combining technology and art with science and engineering, the Kalam Lab helps students build a strong foundation for future success in a rapidly evolving world."
     ],
     "tables": [],
     "notice": "",
     "links": []
   },
   "fee-structure": {
-    "title": "Fee Structure",
+    "title": "Fee Structure 2027-28",
     "source": "https://www.birlaopenmindslko.com/fee-structure.php",
     "image": null,
-    "paragraphs": [],
+    "paragraphs": [
+      "Fee structure for Birla Open Minds International School, BKT Campus, Lucknow, for the academic session 2027-28.",
+      "The following tables present one-time charges, annual academic composite fees and boarding fees."
+    ],
     "tables": [
       [
         [
-          "Particulars",
-          "Amount (Rs.)",
-          "Frequency",
-          "Refundable"
+          "One-Time Charges",
+          "Amount"
         ],
         [
-          "Registration Fees",
-          "Rs. 1100/-",
-          "One-Time",
-          "Non-Refundable"
+          "Registration Fee (One Time)",
+          "₹1,100"
         ],
         [
-          "Admission Fees",
-          "Rs. 25000/-",
-          "One-Time",
-          "Non-Refundable"
+          "Admission Fee (One Time)",
+          "₹25,000"
+        ]
+      ],
+      [
+        [
+          "Class / Grade",
+          "Annual Academic Composite Fee"
         ],
         [
-          "Aerospace Lab Fee",
-          "Rs. 4500 x 2",
-          "Every Year",
-          "In 2 Installments (Apr & Oct) Class 1 onwards"
+          "PG & Nursery",
+          "₹49,700"
         ],
         [
-          "Foundational Years"
+          "K1 & K2",
+          "₹55,700"
         ],
         [
-          "Class",
-          "Annual Tuition Fee",
-          "DISCOUNT RS/12%",
-          "Quarterly Payable",
-          "Monthly"
+          "Grade 1 & 2",
+          "₹71,900"
         ],
         [
-          "Nursery",
-          "18750",
-          "2250",
-          "16500",
-          "5500"
+          "Grade 3, 4 & 5",
+          "₹76,700"
         ],
         [
-          "K-1",
-          "18750",
-          "2250",
-          "16500",
-          "5500"
+          "Grade 6, 7 & 8",
+          "₹80,300"
+        ]
+      ],
+      [
+        [
+          "Class / Grade",
+          "Full Boarding",
+          "5-Day Boarding",
+          "Day Boarding"
         ],
         [
-          "K-2",
-          "18750",
-          "2250",
-          "16500",
-          "5500"
+          "PG & Nursery",
+          "-",
+          "-",
+          "₹1,29,700"
         ],
         [
-          "Class 1",
-          "19300",
-          "2300",
-          "17000",
-          "5667"
+          "K1 & K2",
+          "-",
+          "-",
+          "₹1,35,700"
         ],
         [
-          "Class 2",
-          "19300",
-          "2300",
-          "17000",
-          "5667"
+          "Grade 1 & 2",
+          "₹2,89,900",
+          "₹2,53,900",
+          "₹1,51,900"
         ],
         [
-          "Preparatory Years"
+          "Grade 3, 4 & 5",
+          "₹2,94,700",
+          "₹2,58,700",
+          "₹1,56,700"
         ],
         [
-          "Class",
-          "Annual Tuition Fee",
-          "DISCOUNT RS/12%",
-          "Quarterly Payable",
-          "Monthly"
-        ],
-        [
-          "Class 3",
-          "19800",
-          "2250",
-          "17550",
-          "5850"
-        ],
-        [
-          "Class 4",
-          "19800",
-          "2250",
-          "17550",
-          "5850"
-        ],
-        [
-          "Class 5",
-          "19800",
-          "2250",
-          "17550",
-          "5850"
-        ],
-        [
-          "Middle School Years"
-        ],
-        [
-          "Class",
-          "Annual Tuition Fee",
-          "DISCOUNT RS/12%",
-          "Quarterly Payable",
-          "Monthly"
-        ],
-        [
-          "Class 6",
-          "21000",
-          "2250",
-          "18750",
-          "6250"
+          "Grade 6, 7 & 8",
+          "₹2,98,300",
+          "₹2,62,300",
+          "₹1,60,300"
         ]
       ]
     ],
-    "notice": "Published 2025–2026 information. Confirm current details with admissions. The original annual tuition column appears inconsistent with quarterly figures; it is reproduced as published, not verified.",
+    "notice": "Academic Session 2027-28",
     "links": []
   },
   "transport": {
@@ -336,7 +298,7 @@
   "academics": {
     "title": "Curriculum",
     "source": "https://www.birlaopenmindslko.com/curriculm.php",
-    "image": "/media/birla/academics/class-2nd-bkt-open-mind-school-eb81318f.webp",
+    "image": "/media/birla/infrastructure/classrom-bf9355bd.webp",
     "paragraphs": [
       "The National Education Policy (NEP) 2020 marks a transformative shift in India’s education system, emphasizing holistic development, skill-based learning, and a futuristic approach to education. At Birla Open Minds, we are proud to align our curriculum with the vision and principles of NEP 2020, ensuring that students are well-prepared to meet the demands of the 21st century.",
       "NEP 2020 promotes a balanced learning approach that integrates academics with arts, sports, and life skills. At Birla Open Minds, we go beyond textbooks to encourage experiential learning, critical thinking, and creativity, helping students develop into well-rounded individuals.",

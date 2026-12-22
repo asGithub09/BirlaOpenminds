@@ -1,3 +1,4 @@
+import KalamLab from "@/components/home/KalamLab";
 import AlumniSection from "@/components/home/AlumniSection";
 import VoicesOfTrust from "@/components/home/VoicesOfTrustClient";
 import AdmissionBanner from "@/components/home/AdmissionBanner";
@@ -49,7 +50,7 @@ export default function Home() {
         </Reveal>
 
         <SchoolEcosystem />
-        <section className="container birla-inner-copy"><Reveal><h2 className="section-title">Innovation & Technology</h2><p>Explore the school’s AeroBay laboratory.</p><video controls playsInline preload="none" style={{width:"100%",maxHeight:540,background:"#171717",borderRadius:16}} poster="/media/birla/labs/aerobay-1-1514dc61.webp" src="/media/birla/videos/birla-openminds_aerobay-lab-2-0c571848.mp4"/></Reveal></section><StudentLife />
+        <KalamLab /><StudentLife />
 
         <AlumniSection />
         <VoicesOfTrust />
