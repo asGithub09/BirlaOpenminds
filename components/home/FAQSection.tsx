@@ -1,17 +1,10 @@
-﻿"use client";
+"use client";
 
 import { useState } from "react";
 import { Plus, Minus } from "lucide-react";
 import Reveal from "@/components/animations/Reveal";
 
-const questions = [
-  "Where are our schools located?",
-  "Why Choose Birla Open Minds?",
-  "How can I apply for admission?",
-  "How can I get in touch for more information?",
-  "What are the programmes offered?",
-  "What are the key differences between CBSE and ICSE boards?"
-];
+const questions = [["Where is the school located?", "Bakshi Ka Talab, Sitapur Road, Lucknow."], ["How can I apply?", "Contact the admissions office at 7388807999 for current eligibility and the application process."], ["What curriculum is followed?", "The school describes its curriculum as aligned with NEP 2020, emphasizing experiential and competency-based learning."], ["Where can I find fees?", "See the fee structure page for the published 2025–2026 schedule. Confirm current fees with admissions."], ["Is transport available?", "The source publishes distance-based transport charges. Confirm current routes and availability with the school."]];
 
 export default function FAQSection() {
   const [active, setActive] =
@@ -28,7 +21,7 @@ export default function FAQSection() {
         <Reveal delay={0.12}>
           <div className="faq-list">
 
-            {questions.map((question, index) => {
+            {questions.map(([question, answer], index) => {
               const open = active === index;
 
               return (
@@ -58,16 +51,7 @@ export default function FAQSection() {
                     aria-hidden={!open}
                   >
                     <div className="faq-answer-inner">
-                      <p>
-                        Lorem ipsum dolor sit amet,
-                        consectetur adipiscing elit.
-                        Sed do eiusmod tempor incididunt
-                        ut labore et dolore magna aliqua.
-                        Ut enim ad minim veniam,
-                        quis nostrud exercitation ullamco
-                        laboris nisi ut aliquip ex ea
-                        commodo consequat.
-                      </p>
+                      <p>{answer}</p>
                     </div>
                   </div>
 

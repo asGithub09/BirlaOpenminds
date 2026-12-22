@@ -1,4 +1,4 @@
-﻿export type MenuLink = {
+export type MenuLink = {
   label: string;
   href: string;
   isNew?: boolean;
@@ -13,96 +13,75 @@ export type NavigationItem = {
 
 export const navigation: NavigationItem[] = [
   {
-    label: "Why Birla Open Minds",
-    image: "/media/images/navigation/why-birla.webp",
-    columns: [
+    "label": "Why Birla Open Minds",
+    "image": "/media/birla/campus/open-minds-a-birla-school-lucknow-campus-cbse-schools--89b1d551.webp",
+    "columns": [
       [
-        { label: "Overview", href: "/about" },
-        { label: "Educators", href: "/educators" },
-        { label: "Academics", href: "/academics" },
-        { label: "EuroNova", href: "/euronova" },
         {
-          label: "NEP 2020 Curriculum",
-          href: "/nep-2020-curriculum"
+          "label": "The Birla Story",
+          "href": "/about"
         },
-        { label: "SEL", href: "/sel" }
+        {
+          "label": "Curriculum",
+          "href": "/curriculum"
+        },
+        {
+          "label": "Classrooms & Labs",
+          "href": "/classroom"
+        }
       ],
       [
         {
-          label: "Center of Well Being",
-          href: "/well-being"
-        },
-        { label: "Aspire", href: "/aspire" },
-        {
-          label: "Extra Curricular Activities",
-          href: "/extra-curricular"
+          "label": "Infrastructure",
+          "href": "/infrastructure"
         },
         {
-          label: "Digital Learning",
-          href: "/digital-learning"
-        },
-        {
-          label: "Safety Certification",
-          href: "/safety"
-        },
-        {
-          label: "Orion",
-          href: "/orion",
-          isNew: true
-        },
-        {
-          label: "Board Mastery Program",
-          href: "/board-mastery-program",
-          isNew: true
+          "label": "Sports",
+          "href": "/sports"
         }
       ]
     ]
   },
   {
-    label: "Our Schools",
-    image: "/media/images/navigation/our-schools.webp",
-    columns: [
-      [
-        { label: "Our Schools", href: "/schools" },
-        { label: "Campus 01", href: "/campus-1" },
-        { label: "Campus 02", href: "/campus-2" }
-      ],
-      [
-        { label: "Campus 03", href: "/campus-3" },
-        { label: "Campus 04", href: "/campus-4" },
-        {
-          label: "Infrastructure",
-          href: "/infrastructure"
-        }
-      ]
-    ]
-  },
-  {
-    label: "Blogs",
-    href: "/blog"
-  },
-  {
-    label: "Alumni",
-    href: "/alumni"
-  },
-  {
-    label: "Contact",
-    image: "/media/images/navigation/contact.webp",
-    columns: [
-      [
-        { label: "Contact Us", href: "/contact" },
-        { label: "Careers", href: "/career" }
-      ],
+    "label": "Parent Resources",
+    "image": "/media/birla/gallery/uniform-17f0dc12.webp",
+    "columns": [
       [
         {
-          label: "Admission Enquiry",
-          href: "/admission"
+          "label": "Fee Structure",
+          "href": "/fee-structure"
         },
         {
-          label: "Schedule a Visit",
-          href: "/campus-visit"
+          "label": "Transport",
+          "href": "/transport"
+        },
+        {
+          "label": "Uniform",
+          "href": "/uniform"
+        }
+      ],
+      [
+        {
+          "label": "Calendar",
+          "href": "/calendar"
+        },
+        {
+          "label": "Syllabus",
+          "href": "/syllabus"
+        },
+        {
+          "label": "Book List",
+          "href": "/book-list"
         }
       ]
     ]
+  },
+  {
+    "label": "Blogs",
+    "href": "/blog"
+  },
+  {
+    "label": "Contact",
+    "href": "/contact"
   }
 ];

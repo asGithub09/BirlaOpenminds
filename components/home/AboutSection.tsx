@@ -1,7 +1,7 @@
-﻿import Link from "next/link";
+import Link from "next/link";
 import Reveal from "@/components/animations/Reveal";
 import MediaPlaceholder from "@/components/ui/MediaPlaceholder";
-import { lorem } from "@/data/placeholder-content";
+
 
 export default function AboutSection() {
   return (
@@ -15,7 +15,7 @@ export default function AboutSection() {
             <div className="about-left-column">
               <Reveal direction="left">
                 <MediaPlaceholder
-                  src="/media/images/about-01.webp"
+                  src="/media/birla/campus/open-minds-a-birla-school-lucknow-campus-cbse-schools--89b1d551.webp"
                   label="ABOUT IMAGE 01"
                   className="about-image-one"
                 />
@@ -26,8 +26,8 @@ export default function AboutSection() {
                   <div className="dot-pattern" />
 
                   <div className="about-counter">
-                    <strong>00</strong>
-                    <span>Lorem ipsum</span>
+                    <strong>BKT</strong>
+                    <span>Lucknow</span>
                   </div>
                 </div>
               </Reveal>
@@ -35,7 +35,7 @@ export default function AboutSection() {
 
             <Reveal direction="right" delay={0.12}>
               <MediaPlaceholder
-                src="/media/images/about-02.webp"
+                src="/media/birla/academics/preprimary-1-bkt-birla-open-mind-school-55fcd4a6.webp"
                 label="ABOUT IMAGE 02"
                 className="about-image-two"
               />
@@ -48,7 +48,7 @@ export default function AboutSection() {
               About <span>Us</span>
             </h2>
 
-            <p>{lorem.long}</p>
+            <p>Birla Open Minds International School, BKT Campus, brings together academic learning, creativity, physical development and life skills. Its curriculum emphasizes experiential learning and the principles of NEP 2020.</p>
           </Reveal>
 
         </div>

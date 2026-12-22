@@ -1,51 +1,42 @@
-﻿import SiteHeader from "@/components/layout/SiteHeader";
-import SmoothScroll from "@/components/animations/SmoothScroll";
-import { lorem } from "@/data/placeholder-content";
+﻿import { pageHeroes } from "../../data/page-heroes";
+import SiteHeader from "@/components/layout/SiteHeader";
+import SiteFooter from "@/components/layout/SiteFooter";
+import Image from "next/image";
+import {notFound} from "next/navigation";
+import records from "@/data/birla-pages.json";
+export function generateStaticParams(){return Object.keys(records).map(slug=>({slug}));}
+export default async function Page({params}:{params:Promise<{slug:string}>}){const {slug}=await params;const item=records[slug as keyof typeof records];if(!item)notFound();return <><SiteHeader/><main><section
+  className={`birla-inner-hero premium-inner-hero ${
+    (pageHeroes[slug]?.image ?? item.image)
+      ? "has-photo"
+      : "no-photo"
+  }`}
+>
+  {(pageHeroes[slug]?.image ?? item.image) && (
+    <Image
+      src={pageHeroes[slug]?.image ?? item.image}
+      alt={item.title}
+      fill
+      priority
+      sizes="100vw"
+      style={{
+        objectFit: "cover",
+        objectPosition:
+          pageHeroes[slug]?.position ?? "50% 35%",
+      }}
+    />
+  )}
 
-export default async function PlaceholderPage({
-  params
-}: {
-  params: Promise<{ slug: string }>;
-}) {
-  const { slug } = await params;
+  <div className="premium-inner-hero-content">
+    <div className="premium-inner-eyebrow">
+      BIRLA OPEN MINDS · BKT CAMPUS
+    </div>
 
-  const title = slug
-    .split("-")
-    .map(word =>
-      word.charAt(0).toUpperCase() + word.slice(1)
-    )
-    .join(" ");
+    <h1>{item.title}</h1>
 
-  return (
-    <>
-      <SmoothScroll />
-      <SiteHeader />
+    {pageHeroes[slug]?.subtitle && (
+      <p>{pageHeroes[slug].subtitle}</p>
+    )}
+  </div>
+</section><section className="container birla-inner-copy">{item.notice&&<p><strong>{item.notice}</strong></p>}{item.paragraphs.map((t,i)=><p key={i}>{t}</p>)}{item.tables.map((table,i)=><div className="birla-table-wrap" key={i}><table><tbody>{table.map((row,j)=><tr key={j}>{row.map((cell,k)=>j===0?<th key={k}>{cell}</th>:<td key={k}>{cell}</td>)}</tr>)}</tbody></table></div>)}<a className="brand-button" href={item.source}>View original school information</a></section></main><SiteFooter/></>}
 
-      <main>
-        <section
-          style={{
-            background: "#eeeeee",
-            minHeight: "340px",
-            display: "grid",
-            placeItems: "center"
-          }}
-        >
-          <h1>{title}</h1>
-        </section>
-
-        <section
-          className="container"
-          style={{
-            paddingBlock: "80px",
-            minHeight: "500px"
-          }}
-        >
-          <h2>{title}</h2>
-          <p style={{ marginTop: "24px" }}>
-            {lorem.long}
-          </p>
-        </section>
-      </main>
-    </>
-  );
-}

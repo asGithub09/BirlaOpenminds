@@ -1,4 +1,4 @@
-﻿import Link from "next/link";
+import Link from "next/link";
 import {
   MonitorSmartphone,
   ShieldCheck,
@@ -15,37 +15,37 @@ import MediaPlaceholder from "@/components/ui/MediaPlaceholder";
 const ecosystem = [
   {
     title: "Digital Ecosystem",
-    href: "/digital-learning",
+    href: "/classroom",
     icon: MonitorSmartphone
   },
   {
-    title: "Certified Safe School",
-    href: "/safety",
+    title: "Health & Safety",
+    href: "/infrastructure",
     icon: ShieldCheck
   },
   {
-    title: "Career Guidance",
-    href: "/career-guidance",
+    title: "Stream Labs",
+    href: "/classroom",
     icon: Users
   },
   {
-    title: "University Tie Ups",
-    href: "/university-tie-ups",
+    title: "Aerospace Lab",
+    href: "/classroom",
     icon: GraduationCap
   },
   {
-    title: "Centre of Well Being",
-    href: "/well-being",
+    title: "Student Wellbeing",
+    href: "/infrastructure",
     icon: HeartPulse
   },
   {
     title: "Library",
-    href: "/library",
+    href: "/infrastructure",
     icon: LibraryBig
   },
   {
     title: "Professional Infirmary",
-    href: "/infirmary",
+    href: "/infrastructure",
     icon: BriefcaseMedical
   },
   {
@@ -63,7 +63,7 @@ export default function SchoolEcosystem() {
 
         <Reveal className="ecosystem-visual">
           <MediaPlaceholder
-            src="/media/images/ecosystem.webp"
+            src="/media/birla/infrastructure/bkt-birla-open-mind-school-computer-lab-efff4a6f.webp"
             label="SCHOOL ECOSYSTEM IMAGE"
             className="ecosystem-image"
           />

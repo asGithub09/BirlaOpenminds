@@ -1,27 +1,27 @@
-﻿import Link from "next/link";
+import Link from "next/link";
 import {
   GraduationCap,
   Waves,
   Presentation
 } from "lucide-react";
 import Reveal from "@/components/animations/Reveal";
-import { lorem } from "@/data/placeholder-content";
+
 
 const programmes = [
   {
     title: "Academic Excellence",
     href: "/academics",
-    icon: GraduationCap
+    description: "Conceptual understanding, inquiry and competency-based learning.", icon: GraduationCap
   },
   {
     title: "Co-curricular Programs",
-    href: "/co-curricular",
-    icon: Waves
+    href: "/classroom",
+    description: "Hands-on projects, collaboration and creative exploration.", icon: Waves
   },
   {
     title: "Extra Curricular Programs",
-    href: "/extra-curricular",
-    icon: Presentation
+    href: "/sports",
+    description: "Sports and activities that encourage teamwork and confidence.", icon: Presentation
   }
 ];
 
@@ -36,7 +36,7 @@ export default function SchoolingExperience() {
           </h2>
 
           <p className="section-description">
-            {lorem.medium}
+            A balanced approach to academics, arts, sports and practical life skills.
           </p>
         </Reveal>
 
@@ -55,7 +55,7 @@ export default function SchoolingExperience() {
                 >
                   <h3>{programme.title}</h3>
 
-                  <p>{lorem.long}</p>
+                  <p>{programme.description}</p>
 
                   <span className="experience-icon">
                     <Icon size={35} strokeWidth={1.4} />

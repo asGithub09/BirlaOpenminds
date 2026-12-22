@@ -1,4 +1,4 @@
-﻿import type { Metadata } from "next";
+import type { Metadata } from "next";
 import "@fontsource/montserrat/400.css";
 import "@fontsource/montserrat/500.css";
 import "@fontsource/montserrat/600.css";
@@ -8,7 +8,7 @@ import "@/styles/mega-menu.css";
 
 export const metadata: Metadata = {
   title: "Birla Open Minds International School",
-  description: "School website design prototype",
+  description: "Birla Open Minds International School, BKT Campus, Lucknow. Explore curriculum, campus facilities and admissions.",
   robots: {
     index: false,
     follow: false

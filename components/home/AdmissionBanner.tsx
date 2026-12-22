@@ -1,4 +1,4 @@
-﻿import Link from "next/link";
+import Link from "next/link";
 import Reveal from "@/components/animations/Reveal";
 import MediaPlaceholder from "@/components/ui/MediaPlaceholder";
 
@@ -12,8 +12,8 @@ export default function AdmissionBanner() {
           className="admission-student-wrap"
         >
           <MediaPlaceholder
-            src="/media/images/footer/student-cutout.webp"
-            label="TRANSPARENT STUDENT CUTOUT"
+            src="/media/birla/academics/class-6nd-bkt-open-mind-school-a3e6687a.webp"
+            label="School learning photograph"
             className="admission-student-image"
           />
         </Reveal>

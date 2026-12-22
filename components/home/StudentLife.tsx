@@ -1,7 +1,7 @@
-﻿import Link from "next/link";
+import Link from "next/link";
 import Reveal from "@/components/animations/Reveal";
 import MediaPlaceholder from "@/components/ui/MediaPlaceholder";
-import { lorem } from "@/data/placeholder-content";
+
 
 export default function StudentLife() {
   return (
@@ -14,24 +14,24 @@ export default function StudentLife() {
           </h2>
 
           <p className="section-description">
-            {lorem.medium}
+            Explore moments from school life at the BKT campus.
           </p>
         </Reveal>
 
         <div className="student-gallery">
-          {[1, 2, 3, 4].map((index) => (
+          {["/media/birla/gallery/img_20250416_164404_170-45ab0154.webp", "/media/birla/gallery/img_20250416_164403_898-39927e7b.webp", "/media/birla/gallery/img_20250416_164409_123-29f1da0a.webp", "/media/birla/gallery/img-20250309-wa0079-03f5c01c.webp"].map((src, i) => { const index = i + 1; return (
             <Reveal
               key={index}
               className={`gallery-item gallery-item-${index}`}
               delay={index * 0.08}
             >
               <MediaPlaceholder
-                src={`/media/images/student-life/image-0${index}.webp`}
-                label={`STUDENT LIFE IMAGE 0${index}`}
+                src={src}
+                label={`School gallery photograph ${index}`}
                 className="gallery-image"
               />
             </Reveal>
-          ))}
+          ); })}
         </div>
 
         <Reveal className="section-action">

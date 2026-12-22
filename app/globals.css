@@ -1,4 +1,4 @@
-﻿:root {
+:root {
   --primary: #AC3439;
   --primary-dark: #85262B;
   --white: #ffffff;
@@ -645,4 +645,364 @@ html.lenis, html.lenis body {
   border-color: var(--brand-orange);
   color: var(--brand-charcoal);
 }
+
+
+.birla-hero img{object-fit:cover}.birla-hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(24,15,20,.75),transparent 90%);pointer-events:none}.birla-hero-copy{position:absolute;z-index:1;left:7%;top:50%;transform:translateY(-50%);color:white;max-width:620px;padding-right:20px}.birla-hero-copy h1{font-size:clamp(36px,5vw,76px);line-height:1.05;margin:20px 0 30px}.birla-principal{display:grid;grid-template-columns: minmax(200px, 360px) 1fr;gap:clamp(24px,6vw,90px);align-items:center;padding-block:70px}.birla-principal-photo{height:440px}.birla-principal p{line-height:1.8;margin-top:20px}.birla-inner-hero{position:relative;min-height:300px;display:grid;place-items:center;background:#6b2434;color:white;isolation:isolate}.birla-inner-hero:after{content:"";position:absolute;inset:0;background:#26121b66;z-index:0}.birla-inner-hero h1{z-index:1;font-size:clamp(32px,5vw,64px);text-align:center;padding:20px}.birla-inner-copy{padding-block:60px;min-height:400px}.birla-inner-copy p{line-height:1.8;margin-bottom:20px}.birla-table-wrap{overflow-x:auto;margin:24px 0}.birla-table-wrap table{border-collapse:collapse;width:100%}.birla-table-wrap td,.birla-table-wrap th{padding:14px;border:1px solid #ddd;text-align:left}.birla-table-wrap th{background:#6b2434;color:white}.admission-student-image img{object-fit:cover!important;border-radius:16px}@media(max-width:700px){.birla-principal{grid-template-columns:1fr}.birla-principal-photo{height:360px}}
+
+/* ===== PREMIUM INTERNAL PAGE HERO ===== */
+
+.premium-inner-hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  min-height: 420px;
+  height: clamp(420px, 36vw, 600px);
+  padding: 60px 8%;
+  background: #792b35;
+}
+
+.premium-inner-hero.has-photo::after {
+  background: linear-gradient(
+    90deg,
+    rgba(20, 12, 15, .78) 0%,
+    rgba(20, 12, 15, .42) 42%,
+    rgba(20, 12, 15, .06) 100%
+  );
+}
+
+.premium-inner-hero img {
+  z-index: -1;
+}
+
+.premium-inner-hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 720px;
+  color: #fff;
+}
+
+.premium-inner-eyebrow {
+  font-size: 12px;
+  letter-spacing: 2.2px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: #f4cf87;
+}
+
+.premium-inner-hero h1 {
+  font-size: clamp(40px, 5vw, 76px);
+  line-height: 1.08;
+  font-weight: 600;
+  letter-spacing: -1.5px;
+  padding: 0;
+  margin: 0 0 20px;
+  text-align: left;
+  text-wrap: balance;
+}
+
+.premium-inner-hero-content p {
+  font-size: clamp(16px, 1.3vw, 20px);
+  line-height: 1.65;
+  max-width: 540px;
+  color: rgba(255,255,255,.94);
+}
+
+.premium-inner-hero.no-photo {
+  min-height: 280px;
+  height: auto;
+  background: linear-gradient(
+    115deg,
+    #65232d,
+    #a52e39
+  );
+}
+
+.premium-inner-hero.no-photo::after {
+  display: none;
+}
+
+.birla-inner-copy {
+  max-width: 1200px;
+  margin-inline: auto;
+  padding-block: clamp(40px, 6vw, 90px);
+}
+
+.birla-inner-copy > p {
+  font-size: clamp(16px, 1.1vw, 18px);
+  line-height: 1.9;
+  margin-bottom: 26px;
+  color: #383838;
+}
+
+@media (max-width: 768px) {
+  .premium-inner-hero {
+    height: 420px;
+    min-height: 420px;
+    padding: 32px 6%;
+    align-items: flex-end;
+  }
+
+  .premium-inner-hero.has-photo::after {
+    background: linear-gradient(
+      0deg,
+      rgba(20,12,15,.88),
+      rgba(20,12,15,.25) 65%,
+      transparent
+    );
+  }
+
+  .premium-inner-hero h1 {
+    font-size: clamp(32px, 8vw, 44px);
+    letter-spacing: -.6px;
+  }
+
+  .premium-inner-eyebrow {
+    font-size: 10px;
+    letter-spacing: 1.4px;
+    margin-bottom: 14px;
+  }
+
+  .premium-inner-hero.no-photo {
+    min-height: 240px;
+    height: auto;
+  }
+}
+
+/* ===== END PREMIUM INTERNAL PAGE HERO ===== */
+
+
+/* ===== PROTECTED BIRLA BRAND IDENTITY ===== */
+
+.brand-logo {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+    width: clamp(210px, 15vw, 260px) !important;
+    height: auto !important;
+    flex-shrink: 0 !important;
+    overflow: visible !important;
+}
+
+.brand-logo img {
+    display: block !important;
+    position: static !important;
+    width: 100% !important;
+    height: auto !important;
+    max-width: 100% !important;
+    max-height: none !important;
+    aspect-ratio: 710 / 225 !important;
+    object-fit: contain !important;
+    object-position: left center !important;
+    filter: none !important;
+    transform: none !important;
+    clip-path: none !important;
+    border-radius: 0 !important;
+    opacity: 1 !important;
+}
+
+.reference-footer img[src*="birla-original"] {
+    width: 240px !important;
+    max-width: 100% !important;
+    height: auto !important;
+    object-fit: contain !important;
+    filter: none !important;
+    transform: none !important;
+}
+
+.voice-logo {
+    object-fit: contain !important;
+    height: auto !important;
+    filter: none !important;
+    transform: none !important;
+}
+
+@media (max-width: 1024px) {
+    .brand-logo {
+        width: 200px !important;
+    }
+}
+
+@media (max-width: 768px) {
+    .brand-logo {
+        width: clamp(150px, 42vw, 180px) !important;
+    }
+
+    .reference-footer img[src*="birla-original"] {
+        width: 200px !important;
+    }
+}
+
+/* ===== END PROTECTED BIRLA BRAND IDENTITY ===== */
+
+
+/* ===== APPROVED ORIGINAL BIRLA LOGO ===== */
+
+.brand-logo {
+    width: auto !important;
+    height: auto !important;
+    flex-shrink: 0 !important;
+    overflow: visible !important;
+}
+
+.brand-logo img {
+    width: 110px !important;
+    height: auto !important;
+    max-height: none !important;
+    aspect-ratio: 165 / 119 !important;
+    object-fit: contain !important;
+    filter: none !important;
+    transform: none !important;
+    opacity: 1 !important;
+    border-radius: 0 !important;
+    clip-path: none !important;
+}
+
+.reference-footer img[src*="birla-approved"] {
+    width: 165px !important;
+    height: auto !important;
+    object-fit: contain !important;
+    background: #ffffff;
+    padding: 12px;
+}
+
+.voice-logo {
+    width: 90px !important;
+    height: auto !important;
+    object-fit: contain !important;
+    filter: none !important;
+}
+
+@media (max-width: 768px) {
+    .brand-logo img {
+        width: 85px !important;
+        height: auto !important;
+    }
+}
+
+/* ===== END APPROVED ORIGINAL BIRLA LOGO ===== */
+
+
+/* ===== FINAL BIRLA NAVBAR ALIGNMENT ===== */
+
+.header-inner {
+    min-height: 88px !important;
+    align-items: center !important;
+    box-sizing: border-box !important;
+}
+
+.header-inner .brand-logo {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: auto !important;
+    height: 88px !important;
+    padding: 8px 0 !important;
+    margin: 0 !important;
+    flex-shrink: 0 !important;
+    box-sizing: border-box !important;
+}
+
+.header-inner .brand-logo img {
+    display: block !important;
+    position: static !important;
+    width: auto !important;
+    height: 68px !important;
+    max-height: 68px !important;
+    max-width: none !important;
+    aspect-ratio: auto !important;
+    object-fit: contain !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    transform: none !important;
+    filter: none !important;
+}
+
+@media (max-width: 768px) {
+    .header-inner {
+        min-height: 72px !important;
+    }
+
+    .header-inner .brand-logo {
+        height: 72px !important;
+    }
+
+    .header-inner .brand-logo img {
+        height: 54px !important;
+        max-height: 54px !important;
+    }
+}
+
+/* ===== END FINAL BIRLA NAVBAR ALIGNMENT ===== */
+
+
+/* ===== NAVBAR CONTAINER GEOMETRY FIX ===== */
+
+header:has(.header-inner .brand-logo) {
+    height: auto !important;
+    min-height: 90px !important;
+    max-height: none !important;
+    padding: 0 !important;
+    box-sizing: border-box !important;
+    background: #ffffff !important;
+}
+
+header .header-inner {
+    display: flex !important;
+    align-items: center !important;
+    height: 90px !important;
+    min-height: 90px !important;
+    max-height: none !important;
+    padding-block: 0 !important;
+    margin-block: 0 !important;
+    box-sizing: border-box !important;
+}
+
+header .header-inner .brand-logo {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    align-self: center !important;
+    height: 90px !important;
+    width: auto !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    transform: none !important;
+}
+
+header .header-inner .brand-logo img {
+    width: auto !important;
+    height: 72px !important;
+    max-height: 72px !important;
+    max-width: none !important;
+    aspect-ratio: auto !important;
+    object-fit: contain !important;
+    position: static !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    transform: none !important;
+}
+
+header .mega-desktop-nav {
+    align-self: center !important;
+    margin-block: 0 !important;
+}
+
+@media (max-width: 768px) {
+    header:has(.header-inner .brand-logo),
+    header .header-inner,
+    header .header-inner .brand-logo {
+        height: 76px !important;
+        min-height: 76px !important;
+    }
+
+    header .header-inner .brand-logo img {
+        height: 58px !important;
+        max-height: 58px !important;
+    }
+}
+
+/* ===== END NAVBAR CONTAINER GEOMETRY FIX ===== */
 

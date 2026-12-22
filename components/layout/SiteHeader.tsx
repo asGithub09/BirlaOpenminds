@@ -172,13 +172,15 @@ export default function SiteHeader() {
           className="brand-logo"
           onClick={closeAll}
         >
-          <Image
-            src="/brand/birla-logo.webp"
-            alt="Birla Open Minds International School"
-            width={160}
-            height={54}
-            priority
-          />
+          
+        <Image
+      src="/brand/birla-approved.webp"
+      alt="Birla Open Minds International School BKT Campus"
+      width={165}
+      height={119}
+      priority
+      unoptimized
+    />
         </Link>
 
         <nav
@@ -422,3 +424,4 @@ export default function SiteHeader() {
     </header>
   );
 }
+

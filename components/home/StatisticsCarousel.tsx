@@ -17,36 +17,31 @@ import { Swiper, SwiperSlide } from "swiper/react";
 import type { Swiper as SwiperType } from "swiper";
 
 import "swiper/css";
+import AnimatedNumber from "./AnimatedNumber";
 
 const statistics = [
   {
-    value: "32K+",
-    label: "Lorem ipsum",
+    value: 2020, label: "NEP-aligned curriculum",
     icon: GraduationCap
   },
   {
-    value: "1,800+",
-    label: "Lorem ipsum",
+    value: 5, label: "STEAM disciplines",
     icon: Presentation
   },
   {
-    value: "1,000+",
-    label: "Lorem ipsum",
+    value: 4, label: "Educational stages",
     icon: Monitor
   },
   {
-    value: "570+",
-    label: "Lorem ipsum",
+    value: 3, label: "Transport distance bands",
     icon: Bus
   },
   {
-    value: "18+",
-    label: "Lorem ipsum",
+    value: 21, label: "21st-century learning",
     icon: School
   },
   {
-    value: "100+",
-    label: "Lorem ipsum",
+    value: 6, label: "Featured sports",
     icon: Trophy
   }
 ];
@@ -114,7 +109,7 @@ export default function StatisticsCarousel() {
                   </span>
 
                   <div className="statistic-content">
-                    <strong>{stat.value}</strong>
+                    <AnimatedNumber value={stat.value} />
                     <span>{stat.label}</span>
                   </div>
                 </div>
@@ -136,3 +131,4 @@ export default function StatisticsCarousel() {
     </section>
   );
 }
+
